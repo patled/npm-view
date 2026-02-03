@@ -1,0 +1,25 @@
+{
+  "name": "npm-view",
+  "version": "1.0.0",
+  "description": "CLI to list NPM package versions with optional semver filters",
+  "bin": {
+    "npm-view": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node bin/cli.js react --limit 3"
+  },
+  "keywords": [
+    "npm",
+    "versions",
+    "semver",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "semver": "^7.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
